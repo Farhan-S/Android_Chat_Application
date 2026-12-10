@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./app/src/main/java/com/example/easychat/adapter/public/fonts/fa-solid-700.ttf"],
+      "args": ["./app/src/debug/res/mipmap-anydpi-v26/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
